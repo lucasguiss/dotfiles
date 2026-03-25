@@ -1,0 +1,9 @@
+[wsl2]
+memory=32GB
+processors=8
+swap=16GB
+
+[experimental]
+autoMemoryReclaim=gradual
+dnsTunneling=true
+sparseVhd=true
