@@ -1,0 +1,5 @@
+# Pinned by version AND sha256 (pip --require-hashes). Update both together.
+playwright==1.65.3 \
+    --hash=sha256:e1615b0858acfc20ca2b81bfdb74a0792a5e614889f296300d222446a55a77bf
+greenlet==3.5.6 \
+    --hash=sha256:f98e8215e172f567ce80eeaed9107fb4d32b6c44f26983d9b8334658136a205a
