@@ -1,0 +1,13 @@
+# --- dotfiles (github.com/lucasguiss/dotfiles) ---
+eval "$(starship init bash)"
+eval "$(zoxide init bash)"
+eval "$(fzf --bash)"
+
+alias ls='eza --icons --long --all'
+alias cd='z'
+
+if command -v pokemon-colorscripts >/dev/null; then
+    pokemon-colorscripts -n dragapult --no-title > /tmp/fastfetch_pokemon.txt && fastfetch --logo /tmp/fastfetch_pokemon.txt --logo-type file
+else
+    fastfetch
+fi
