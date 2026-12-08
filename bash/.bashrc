@@ -9,7 +9,11 @@ eval "$(fzf --bash)"
 alias ls='eza --icons --long --all'
 alias cd='z'
 
-pokemon-colorscripts -n dragapult --no-title > /tmp/fastfetch_pokemon.txt && fastfetch
+if command -v pokemon-colorscripts >/dev/null; then
+    pokemon-colorscripts -n dragapult --no-title > /tmp/fastfetch_pokemon.txt && fastfetch --logo /tmp/fastfetch_pokemon.txt --logo-type file
+else
+    fastfetch
+fi
 
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
